@@ -1,0 +1,17 @@
+# Fake data: the CSV files in data/, read by an in-memory DuckDB, so every run starts from a
+# fresh copy. `mail` is Cloud's own SMTP account, from the sandbox agent's environment.
+connections:
+  sample:
+    targets:
+      dev: {type: duckdb}
+destinations:
+  mail:
+    targets:
+      dev:
+        type: email
+        host: "{{ env_var('DRE_SANDBOX_SMTP_HOST') }}"
+        port: "{{ env_var('DRE_SANDBOX_SMTP_PORT', '587') }}"
+        tls: "{{ env_var('DRE_SANDBOX_SMTP_TLS', 'starttls') }}"
+        username: "{{ env_var('DRE_SANDBOX_SMTP_USER') }}"
+        password: "{{ env_var('DRE_SANDBOX_SMTP_PASSWORD') }}"
+        from: "{{ env_var('DRE_SANDBOX_SMTP_FROM') }}"

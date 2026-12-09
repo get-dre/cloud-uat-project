@@ -1,0 +1,7 @@
+description: Operating expenses by department, account and month (fake data).
+queries:
+  - query: expenses
+    tab_name: Expenses
+    columns:
+      amount: {format: "#,##0.00", total: sum}
+output: {format: xlsx}

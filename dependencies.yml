@@ -1,0 +1,5 @@
+plugins:
+  - duckdb
+  - csv
+  - xlsx
+  - email

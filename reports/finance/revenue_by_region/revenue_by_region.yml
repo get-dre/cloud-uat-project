@@ -1,0 +1,7 @@
+description: Invoiced revenue by region, legal entity and month (fake data).
+queries:
+  - query: revenue
+    tab_name: Revenue
+    columns:
+      revenue: {format: "#,##0.00", total: sum}
+output: {format: xlsx}

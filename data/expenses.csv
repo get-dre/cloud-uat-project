@@ -1,0 +1,166 @@
+month,department,account,amount
+2026-01,Sales,Travel,6430.35
+2026-01,Sales,Salaries,33491.47
+2026-01,Sales,Software,5824.28
+2026-01,Marketing,Advertising,7182.21
+2026-01,Marketing,Events,5105.20
+2026-01,Marketing,Salaries,33616.12
+2026-01,Engineering,Salaries,46388.87
+2026-01,Engineering,Cloud hosting,7071.50
+2026-01,Engineering,Software,5978.40
+2026-01,Finance,Salaries,33993.22
+2026-01,Finance,Audit fees,5890.31
+2026-01,Finance,Software,6850.92
+2026-01,Operations,Rent,5766.05
+2026-01,Operations,Utilities,6536.68
+2026-01,Operations,Salaries,47729.94
+2026-02,Sales,Travel,7445.81
+2026-02,Sales,Salaries,33397.12
+2026-02,Sales,Software,5206.29
+2026-02,Marketing,Advertising,5484.28
+2026-02,Marketing,Events,6836.77
+2026-02,Marketing,Salaries,34664.60
+2026-02,Engineering,Salaries,46401.19
+2026-02,Engineering,Cloud hosting,6213.19
+2026-02,Engineering,Software,5617.98
+2026-02,Finance,Salaries,48643.86
+2026-02,Finance,Audit fees,6357.28
+2026-02,Finance,Software,5230.17
+2026-02,Operations,Rent,7235.94
+2026-02,Operations,Utilities,6939.22
+2026-02,Operations,Salaries,48736.37
+2026-03,Sales,Travel,6997.93
+2026-03,Sales,Salaries,48343.12
+2026-03,Sales,Software,7002.01
+2026-03,Marketing,Advertising,4856.72
+2026-03,Marketing,Events,6016.77
+2026-03,Marketing,Salaries,45893.89
+2026-03,Engineering,Salaries,39189.98
+2026-03,Engineering,Cloud hosting,6847.44
+2026-03,Engineering,Software,7496.65
+2026-03,Finance,Salaries,44349.81
+2026-03,Finance,Audit fees,6846.14
+2026-03,Finance,Software,5120.23
+2026-03,Operations,Rent,5733.07
+2026-03,Operations,Utilities,5940.90
+2026-03,Operations,Salaries,48153.95
+2026-04,Sales,Travel,5322.08
+2026-04,Sales,Salaries,43300.60
+2026-04,Sales,Software,6534.93
+2026-04,Marketing,Advertising,7335.65
+2026-04,Marketing,Events,5472.57
+2026-04,Marketing,Salaries,42594.45
+2026-04,Engineering,Salaries,39623.00
+2026-04,Engineering,Cloud hosting,5214.11
+2026-04,Engineering,Software,5706.31
+2026-04,Finance,Salaries,40912.49
+2026-04,Finance,Audit fees,5080.42
+2026-04,Finance,Software,6463.42
+2026-04,Operations,Rent,6160.18
+2026-04,Operations,Utilities,5962.21
+2026-04,Operations,Salaries,49122.50
+2026-05,Sales,Travel,7115.67
+2026-05,Sales,Salaries,41726.39
+2026-05,Sales,Software,7053.63
+2026-05,Marketing,Advertising,5697.20
+2026-05,Marketing,Events,6969.81
+2026-05,Marketing,Salaries,47884.53
+2026-05,Engineering,Salaries,41815.66
+2026-05,Engineering,Cloud hosting,7440.37
+2026-05,Engineering,Software,5427.30
+2026-05,Finance,Salaries,37681.94
+2026-05,Finance,Audit fees,6375.93
+2026-05,Finance,Software,5116.94
+2026-05,Operations,Rent,5292.96
+2026-05,Operations,Utilities,5884.57
+2026-05,Operations,Salaries,49292.35
+2026-06,Sales,Travel,6544.78
+2026-06,Sales,Salaries,48233.98
+2026-06,Sales,Software,4997.03
+2026-06,Marketing,Advertising,6098.45
+2026-06,Marketing,Events,5268.74
+2026-06,Marketing,Salaries,42978.20
+2026-06,Engineering,Salaries,48309.64
+2026-06,Engineering,Cloud hosting,6262.38
+2026-06,Engineering,Software,7224.23
+2026-06,Finance,Salaries,44596.18
+2026-06,Finance,Audit fees,6223.20
+2026-06,Finance,Software,4904.40
+2026-06,Operations,Rent,7382.70
+2026-06,Operations,Utilities,5074.40
+2026-06,Operations,Salaries,43624.77
+2026-07,Sales,Travel,6568.33
+2026-07,Sales,Salaries,48623.97
+2026-07,Sales,Software,6775.03
+2026-07,Marketing,Advertising,4962.69
+2026-07,Marketing,Events,4845.14
+2026-07,Marketing,Salaries,36042.76
+2026-07,Engineering,Salaries,36703.27
+2026-07,Engineering,Cloud hosting,5421.61
+2026-07,Engineering,Software,5692.35
+2026-07,Finance,Salaries,36036.73
+2026-07,Finance,Audit fees,7326.12
+2026-07,Finance,Software,5391.32
+2026-07,Operations,Rent,5180.89
+2026-07,Operations,Utilities,5089.68
+2026-07,Operations,Salaries,36504.48
+2026-08,Sales,Travel,5131.76
+2026-08,Sales,Salaries,36622.49
+2026-08,Sales,Software,5756.02
+2026-08,Marketing,Advertising,7035.66
+2026-08,Marketing,Events,7033.78
+2026-08,Marketing,Salaries,34167.69
+2026-08,Engineering,Salaries,40710.51
+2026-08,Engineering,Cloud hosting,7282.03
+2026-08,Engineering,Software,6429.29
+2026-08,Finance,Salaries,44632.66
+2026-08,Finance,Audit fees,4853.78
+2026-08,Finance,Software,7366.01
+2026-08,Operations,Rent,6185.19
+2026-08,Operations,Utilities,6553.23
+2026-08,Operations,Salaries,45694.90
+2026-09,Sales,Travel,5338.33
+2026-09,Sales,Salaries,47045.36
+2026-09,Sales,Software,5132.18
+2026-09,Marketing,Advertising,4899.85
+2026-09,Marketing,Events,5673.04
+2026-09,Marketing,Salaries,47773.75
+2026-09,Engineering,Salaries,38713.23
+2026-09,Engineering,Cloud hosting,6505.22
+2026-09,Engineering,Software,4899.23
+2026-09,Finance,Salaries,38139.41
+2026-09,Finance,Audit fees,4852.29
+2026-09,Finance,Software,5246.87
+2026-09,Operations,Rent,6308.57
+2026-09,Operations,Utilities,6269.10
+2026-09,Operations,Salaries,47499.97
+2026-10,Sales,Travel,5350.89
+2026-10,Sales,Salaries,32315.40
+2026-10,Sales,Software,6030.28
+2026-10,Marketing,Advertising,6221.66
+2026-10,Marketing,Events,6820.94
+2026-10,Marketing,Salaries,44444.18
+2026-10,Engineering,Salaries,42203.29
+2026-10,Engineering,Cloud hosting,4856.08
+2026-10,Engineering,Software,7495.49
+2026-10,Finance,Salaries,46585.74
+2026-10,Finance,Audit fees,6384.83
+2026-10,Finance,Software,6776.81
+2026-10,Operations,Rent,7430.52
+2026-10,Operations,Utilities,6789.45
+2026-10,Operations,Salaries,34885.12
+2026-11,Sales,Travel,5220.83
+2026-11,Sales,Salaries,37890.35
+2026-11,Sales,Software,5447.02
+2026-11,Marketing,Advertising,7220.75
+2026-11,Marketing,Events,7200.65
+2026-11,Marketing,Salaries,40010.85
+2026-11,Engineering,Salaries,46983.85
+2026-11,Engineering,Cloud hosting,6009.80
+2026-11,Engineering,Software,6765.32
+2026-11,Finance,Salaries,43434.45
+2026-11,Finance,Audit fees,7444.55
+2026-11,Finance,Software,6053.07
+2026-11,Operations,Rent,5319.99
+2026-11,Operations,Utilities,6222.64
+2026-11,Operations,Salaries,33389.05

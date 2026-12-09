@@ -1,0 +1,7 @@
+description: Unpaid invoices by customer and days overdue at `as_of` (fake data).
+queries:
+  - query: open_invoices
+    tab_name: Aging
+    columns:
+      amount: {format: "#,##0.00", total: sum}
+output: {format: xlsx}
